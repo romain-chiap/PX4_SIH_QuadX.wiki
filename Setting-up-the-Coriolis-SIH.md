@@ -1,7 +1,5 @@
 Romain Chiappinelli - Coriolis g Corporation - January 2019
 
-![](https://github.com/romain-chiap/PX4_SIH_QuadX/blob/master/Documentation/img/FG_screenshot.png)
-
 Required Hardware:
 - a desktop computer
 - a [PX4 compatible hardware autopilot](https://docs.px4.io/en/flight_controller/), with its USB cable
@@ -58,3 +56,5 @@ Once the sih and FlightGear are running, the sih can be redirected to FlighGear 
 If FlightGear is running correctly, the quad should be displayed on the ground. 
 
 When arming the system and throttling up, the quad should respond to the user inputs.
+
+![](https://github.com/romain-chiap/PX4_SIH_QuadX/blob/master/Documentation/img/FG_screenshot.png)
