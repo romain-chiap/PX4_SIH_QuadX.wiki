@@ -17,6 +17,8 @@ Required software:
   3. Add `sih` into the makefile in *Firmware/boards/..*, for instance *Firmware/boards/auav/x21/default.cmake* under MODULES.
   4. Copy and past the file **sih.msg** in *Firmware/msg*. Then add `sih.msg` in *Firmware/msg/CMakeLists.txt*
   5. In the Terminal, run a `make clean`. Then compile and upload the firmware to the board, for instance `make auav_x21`
-  6. In QGC, select the airframe _HIL Quadcopter X_. Then go to the NSH console and start the sih by typing `sih start`, the states of the sih can be checked by typing `listener sih`. 
+  6. In QGC, select the airframe _HIL Quadcopter X_ and let the autopilot reboot. Then go to the NSH console and start the sih by typing `sih start`, the states of the sih can be checked by typing `listener sih`. The memory and CPU requirement of the sih can be checked with the `top` command.
 
 At this point the sih is running, using the RC transmitter, the user could arm the system and simulate a flight. In the map in QGroundControl, the vehicle should be moving and its attitude changing. Mission, modes and failsafe can be simulated as well. The logs can be extracted as after a normal flight.
+
+**Note**, a user willing the sih module to start automatically might refer to [this page](https://dev.px4.io/en/concept/system_startup.html#customizing-the-system-startup)
