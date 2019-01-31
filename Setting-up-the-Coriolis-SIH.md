@@ -1,5 +1,7 @@
 Romain Chiappinelli - Coriolis g Corporation - January 2019
 
+![](https://github.com/romain-chiap/PX4_SIH_QuadX/blob/master/Documentation/img/FG_screenshot.png)
+
 Required Hardware:
 - a desktop computer
 - a [PX4 compatible hardware autopilot](https://docs.px4.io/en/flight_controller/), with its USB cable
