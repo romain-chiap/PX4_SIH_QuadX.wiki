@@ -14,7 +14,7 @@ Required software:
 
 # Compiling and running the Coriolis SIH
   1. Clone or download the [PX4_SIH_QuadX](https://github.com/romain-chiap/PX4_SIH_QuadX) repository
-  2. Copy the **PX4_SIH_QuadX/PX4/modules/sih/** folder and its content and paste it into the [PX4 Firmware](https://github.com/PX4/Firmware) *Firmware/modules*
+  2. Copy the **PX4_SIH_QuadX/PX4/modules/sih/** folder and its content and paste it into the [PX4 Firmware](https://github.com/PX4/Firmware) *Firmware/src/modules*
   3. Add `sih` into the makefile in *Firmware/boards/..*, for instance *Firmware/boards/auav/x21/default.cmake* under MODULES.
   4. Copy the file **sih.msg** and paste it in *Firmware/msg*. Then add `sih.msg` in *Firmware/msg/CMakeLists.txt*
   5. In the Terminal, run a `make clean`. Then compile and upload the firmware to the board, for instance `make auav_x21 upload`
