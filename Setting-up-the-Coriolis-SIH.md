@@ -14,9 +14,9 @@ Required software:
 
 # Compiling and running the Coriolis SIH
   1. Clone or download the [PX4_SIH_QuadX](https://github.com/romain-chiap/PX4_SIH_QuadX) repository
-  2. Copy the **PX4_SIH_QuadX/PX4/modules/sih/** folder and its content and past it into the [PX4 Firmware](https://github.com/PX4/Firmware) *Firmware/modules*
+  2. Copy the **PX4_SIH_QuadX/PX4/modules/sih/** folder and its content and paste it into the [PX4 Firmware](https://github.com/PX4/Firmware) *Firmware/modules*
   3. Add `sih` into the makefile in *Firmware/boards/..*, for instance *Firmware/boards/auav/x21/default.cmake* under MODULES.
-  4. Copy the file **sih.msg** and past it in *Firmware/msg*. Then add `sih.msg` in *Firmware/msg/CMakeLists.txt*
+  4. Copy the file **sih.msg** and paste it in *Firmware/msg*. Then add `sih.msg` in *Firmware/msg/CMakeLists.txt*
   5. In the Terminal, run a `make clean`. Then compile and upload the firmware to the board, for instance `make auav_x21 upload`
   6. In QGC, select the airframe _HIL Quadcopter X_ and let the autopilot reboot. Then go to the NSH console and start the sih by typing `sih start`, the states of the sih can be checked by typing `listener sih`. The memory and CPU requirement of the sih can be checked with the `top` command.
 
@@ -26,7 +26,7 @@ At this point the sih is running, using the RC transmitter, the user could arm t
 
 
 # Adding a vehicle and launching FlightGear
-1. Copy the **PX4_SIH_QuadX/FlightGear/Aircraft/quad/** folder and its content and past it in the **Aircraft** folder of FlightGear. Ususally something like _C:\Program Files\FlightGear 3.4.0\data\Aircraft_ in Windows or _/usr/share/games/flightgear/Aircraft_ in Ubuntu.
+1. Copy the **PX4_SIH_QuadX/FlightGear/Aircraft/quad/** folder and its content and paste it in the **Aircraft** folder of FlightGear. Ususally something like _C:\Program Files\FlightGear 3.4.0\data\Aircraft_ in Windows or _/usr/share/games/flightgear/Aircraft_ in Ubuntu.
 2. Launch FlightGear from the terminal 
 
 - in Windows (needs to be modified according the FlightGear version)
