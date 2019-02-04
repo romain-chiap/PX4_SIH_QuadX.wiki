@@ -4,7 +4,7 @@ Required Hardware:
 - a desktop computer
 - a [PX4 compatible hardware autopilot](https://docs.px4.io/en/flight_controller/), with its USB cable
 - a [USB to UART converter](https://www.robotshop.com/ca/en/usb-to-ttl-converter-bk004.html), with cables to be connected to the hardware autopilot (necessary for the vehicle display in FlightGear).
-- a [PX4 compatible RC transmitter](https://docs.px4.io/en/getting_started/rc_transmitter_receiver.html). That can be a [PS3 or PS4 joytick](https://docs.qgroundcontrol.com/en/SetupView/Joystick.html) for instance.
+- a [PX4 compatible RC transmitter](https://docs.px4.io/en/getting_started/rc_transmitter_receiver.html). Alternatively, a user willing to use the sih without a transmitter can use a [joytick](https://docs.qgroundcontrol.com/en/SetupView/Joystick.html) for instance.
 
 Required software:
 - it is assumed that the user is able to compile the [PX4 Firmware](https://github.com/PX4/Firmware) (tested on version 1.8.2)
@@ -15,8 +15,8 @@ Required software:
 # Compiling and running the Coriolis SIH
   1. Clone or download the [PX4_SIH_QuadX](https://github.com/romain-chiap/PX4_SIH_QuadX) repository
   2. Copy the **PX4_SIH_QuadX/PX4/modules/sih/** folder and its content and paste it into the [PX4 Firmware](https://github.com/PX4/Firmware) *Firmware/src/modules*
-  3. Add `sih` into the makefile in *Firmware/boards/..*, for instance *Firmware/boards/auav/x21/default.cmake* under MODULES.
-  4. Copy the file **sih.msg** and paste it in *Firmware/msg*. Then add `sih.msg` in *Firmware/msg/CMakeLists.txt*
+  3. Add the sih into the makefile in *Firmware/boards/..*, for instance open *Firmware/boards/auav/x21/default.cmake*, and under MODULES add the line `sih`.
+  4. Copy the file **sih.msg** and paste it in *Firmware/msg*. Then in *Firmware/msg/CMakeLists.txt*, add in the following line `sih.msg`.
   5. In the Terminal, run a `make clean`. Then compile and upload the firmware to the board, for instance `make auav_x21 upload`
   6. In QGC, select the airframe _HIL Quadcopter X_ and let the autopilot reboot. Then go to the NSH console and start the sih by typing `sih start`, the states of the sih can be checked by typing `listener sih`. The memory and CPU requirement of the sih can be checked with the `top` command.
 
