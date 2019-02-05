@@ -1,4 +1,15 @@
-The serial to UDP is a console application written in Java to redirect the position and attitude send from the autopilot towards FlightGear. 
+The serial_to_UDP is a console application written in Java to redirect the position and attitude send from the autopilot towards FlightGear. 
+
+The autopilot send the position and orientation of the vehicle from a serial connection to the desktop computer.
+SerialToUDP reads these information and convert them to UDP format, to be sent to FlightGear
+
+# How to use the serial to UDP application
+
+The executable jar file (.jar) and its configuration file (.config) can be found in [Serial_to_UDP_Java](https://github.com/romain-chiap/PX4_SIH_QuadX/tree/master/Serial_to_UDP_Java)
+
+The .config file can be open as a text file to edit the connection before calling the executable (i.e. serial port name, bauds rate, UDP port, etc)
+
+The executable can be called from a terminal pointing to its folder by typing `java -jar SerialToUDP.jar -v`, where `-v` enables the verbose mode.
 
 # About the Serial message sent by the autopilot
 The **sih** module send a serial message on the given serial port every 40ms. The serial port and Bauds rate can be configured in `Sih::run()` in the file [sih.cpp](https://github.com/romain-chiap/PX4_SIH_QuadX/blob/master/PX4/src/modules/sih/sih.cpp).
@@ -16,7 +27,7 @@ where
 # About the UDP message sent to FlightGear
 [FlightGear](http://home.flightgear.org/), an open source flight simulator is used to display the drone position and attitude. FlightGear can be used a display tool by [disabling its flight dynamic model (fdm)](http://wiki.flightgear.org/Property_Tree/Sockets#Using_Proprietary.2FExternal_FDMs).
 
-The UDP message sent to FlightGear must be 408 bytes in length and should correspond to the structure described in [net_fdm.hxx](https://github.com/FlightGear/flightgear/blob/next/src/Network/net_fdm.hxx)
+The UDP message sent to FlightGear must be 408 binary bytes big endian format and should correspond to the structure described in [net_fdm.hxx](https://github.com/FlightGear/flightgear/blob/next/src/Network/net_fdm.hxx)
 
 The UDP message will look something like that 
 ```
