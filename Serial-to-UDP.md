@@ -1,4 +1,4 @@
-The serial_to_UDP is a console application written in Java to redirect the position and attitude send from the autopilot towards FlightGear. 
+The serial_to_UDP is a console application written in Java to redirect the position and attitude send from the autopilot towards FlightGear. [Java Runtime Environment (JRE)](https://www.oracle.com/technetwork/java/javase/downloads/index.html) is necessary.
 
 The autopilot send the position and orientation of the vehicle from a serial connection to the desktop computer.
 SerialToUDP reads these information and convert them to UDP format, to be sent to FlightGear
@@ -7,7 +7,7 @@ SerialToUDP reads these information and convert them to UDP format, to be sent t
 
 The executable jar file (.jar) and its configuration file (.config) can be found in [Serial_to_UDP_Java](https://github.com/romain-chiap/PX4_SIH_QuadX/tree/master/Serial_to_UDP_Java)
 
-The .config file can be open as a text file to edit the connection before calling the executable (i.e. serial port name, bauds rate, UDP port, etc)
+The .config file can be open as a text file to edit the connection before calling the executable (i.e. serial port name, bauds rate, IP address and UDP port).
 
 The executable can be called from a terminal pointing to its folder by typing `java -jar SerialToUDP.jar -v`, where `-v` enables the verbose mode.
 
