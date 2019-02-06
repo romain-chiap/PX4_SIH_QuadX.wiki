@@ -49,7 +49,7 @@ FlightGear should be open with a view on the quad.
 
 # Displaying the SIH in FlightGear
 Once the sih and FlightGear are running, the sih can be redirected to FlighGear to display the vehicle trajectory.
-1. Connect the USB to UART on the Debug port (on the auav-x21 this is the Serial 5 on UART7). If the Debug port is not Serial5, `"/dev/ttyS5/"` needs to be modified to the correct serial number in _sih.cpp_ (and the Firmware needs to be recompiled).
+1. Connect the USB to UART on the Debug port (on the auav-x21 this is the Serial 5 on UART7). If the Debug port is not Serial5, `"/dev/ttyS5/"` needs to be modified to the correct serial number in _sih.hpp_ (and the Firmware needs to be recompiled).
 2. The serial to UDP bridge can be configured by editing [SerialToUDP.config](https://github.com/romain-chiap/PX4_SIH_QuadX/blob/master/Serial_to_UDP_Java/SerialToUDP.config). The serial port name should be configured to match the serial port of the USB to UART converter.
 3. Opening a terminal pointing to the Serial_to_UDP_Java folder, the Serial to UDP bridge can be launched by typing `java -jar SerialToUDP.jar -v`. The `-v` starts the verbose mode. **Note** if SerialToUDP.jar fails to open the serial port, but the serial port is correct, the user should attempt to close QGroundControl and try again.
 
