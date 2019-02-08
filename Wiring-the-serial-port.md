@@ -1,5 +1,5 @@
 # USB to UART
-The usb to uart cable can be bought [here](https://www.robotshop.com/ca/en/usb-to-ttl-converter-bk004.html) for instance. Don't forget to buy the cables if needed.
+The usb to uart converter can be bought [here](https://www.robotshop.com/ca/en/usb-to-ttl-converter-bk004.html) for instance. Don't forget to buy the cables if needed.
 
 # AUAV-x21 board
 
