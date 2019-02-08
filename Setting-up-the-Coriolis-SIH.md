@@ -3,7 +3,7 @@ Romain Chiappinelli - Coriolis g Corporation - January 2019
 Required Hardware:
 - a desktop computer
 - a [PX4 compatible hardware autopilot](https://docs.px4.io/en/flight_controller/), with its USB cable
-- a [USB to UART converter](https://www.robotshop.com/ca/en/usb-to-ttl-converter-bk004.html), with cables to be connected to the hardware autopilot (necessary for the vehicle display in FlightGear).
+- a USB to UART converter (necessary for the vehicle display in FlightGear). Additional information and wiring are described on this [page](https://github.com/romain-chiap/PX4_SIH_QuadX/wiki/Wiring-the-serial-port).
 - a [PX4 compatible RC transmitter](https://docs.px4.io/en/getting_started/rc_transmitter_receiver.html). Alternatively, a user willing to use the sih without a transmitter can use a [joytick](https://docs.qgroundcontrol.com/en/SetupView/Joystick.html) for instance.
 
 Required software:
